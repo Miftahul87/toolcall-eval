@@ -1,5 +1,7 @@
 # toolcall-eval
 
+[![ci](https://github.com/Miftahul87/toolcall-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/Miftahul87/toolcall-eval/actions/workflows/ci.yml)
+
 A function-calling benchmark that grades **what the agent did to the world**,
 not whether its calls match a reference transcript.
 
@@ -12,6 +14,15 @@ outcome passes; the right calls in the wrong order, one call too many, or a
 guessed argument do not.
 
 Standard library only, including the JSON Schema validator.
+
+## Install
+
+```bash
+pip install git+https://github.com/Miftahul87/toolcall-eval
+toolbench --help
+```
+
+Python 3.11+. You can also run it from a checkout with `python -m`.
 
 ## Task categories
 
